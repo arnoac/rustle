@@ -6,11 +6,11 @@
 
 <p align="center">A web browser for Windows with its own engine, written in Rust.</p>
 
+**Rustle is a work in progress.** The goal is to be as good as the main browsers first, and then better than them. It isn't there yet. Many sites work and some don't, and it is a good deal slower than Chrome. If you try it, keep another browser installed.
+
 ![Rustle 1.0.0-rc.46 showing a GitHub page](images/screenshot.png)
 
 Rustle has its own HTML parser, CSS engine, layout and page painting. It isn't based on Chromium, Firefox or WebKit. JavaScript runs on V8, the script engine that Chrome uses too.
-
-It is a release candidate. Many sites work and some don't, and it is a good deal slower than Chrome. If you try it, keep another browser installed.
 
 ## Download
 
@@ -34,17 +34,53 @@ Web pages run in separate processes that can't open your files or start programs
 
 ## Where it stands
 
-These numbers are from the last week of December 2026, on one Windows 11 PC, with rc.45 next to Chrome 159. rc.46 is a small security release on top of rc.45 and hasn't been measured again.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/scores-dark.svg">
+  <img src="images/scores-light.svg" alt="Rustle rc.45 and rc.39 compared with Chrome, Edge, Firefox and Safari. The numbers are in the table below.">
+</picture>
 
-| | Rustle rc.45 | Chrome 159 |
-|---|---|---|
-| Web platform tests, files passed completely (of 3,749) | 1,755 | 3,469 |
-| Speedometer 3.1, higher is better | 4.75 | 24 to 27 |
-| Memory with 24 tabs of real websites | 8.2 GB | 4.0 GB |
+The web test results of the other browsers are public ones from [wpt.fyi](https://wpt.fyi/). Everything else was measured on one Windows 11 PC. Chrome's web tests ran there too and came out 2 points lower than on wpt.fyi, so small differences mean little.
 
-The [web platform tests](https://web-platform-tests.org/) are the shared test suite of the browser makers. This was a first run over a selection of them, not the whole suite. Counting single checks instead of whole files, Rustle passes about 55% of what Chrome passes.
+| | Rustle rc.45 | Rustle rc.39 | Chrome | Edge | Firefox | Safari |
+|---|---|---|---|---|---|---|
+| Official web tests | 47% | 25% | 95% | 94% | 91% | 86% |
+| Speedometer 3.1 | 4.8 |  | 27.2 | not measured yet | not measured yet |  |
+| JetStream 3 | 189 |  | 257 | not measured yet | not measured yet |  |
+| Memory with 24 tabs | 8.2 GB |  | 4.0 GB | not measured yet | not measured yet |  |
 
-The memory test took 14 GB in rc.43, an unpublished build from a few days earlier.
+rc.39 was the first public version, six days before rc.46. It passed 25% of the web tests and rc.45 passes 47%. Its speed and memory have not been measured.
+
+Rustle is behind the other browsers in all four. The chart is redrawn with every release, so you can see whether the gap is closing.
+
+The numbers are from December 2026 and rc.45. rc.46 is a small security release on top of it and hasn't been measured again.
+
+- The [web tests](https://web-platform-tests.org/) are the suite that browser makers share. The chart counts 3,743 files from it, a selection and not the whole suite. The public results are for Chrome 159, Edge 159, Firefox 162 and Safari 27.3. Some files ran in real tabs in rc.45, which rc.39 can't do in this test. That accounts for less than one point.
+- Speedometer, JetStream and memory were measured with Chrome 159. Safari is missing there because it doesn't run on Windows.
+
+## Milestones
+
+Reached:
+
+- rc.39, 21 December 2026: the first public version.
+- rc.45: 47% of the web tests above, up from 25% in rc.39.
+- rc.45: web pages run in separate processes that can't open your files or start programs.
+- rc.45: 24 tabs of real websites fit in 8.2 GB of memory. A build from a few days earlier needed 14 GB.
+
+Next:
+
+- Pass 60% of the web tests above. It is 47% now.
+- Score 10 in Speedometer. It is 4.8 now.
+- Need no more memory than Chrome for the same 24 tabs, which is about half of what Rustle needs now.
+- Run embedded pages from other sites in a process of their own.
+
+Later:
+
+- Pass as many of the web tests as Safari, then as many as Chrome.
+- Match Chrome in Speedometer and JetStream.
+- Beat Chrome on pages with live data, such as stock charts: new prices on screen sooner, with less memory.
+- Version 1.0, after a security check by people outside the project.
+
+These are goals and not promises, and they have no dates.
 
 ## Known problems
 

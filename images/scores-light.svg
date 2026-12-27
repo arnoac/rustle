@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 416" width="830" height="416" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><title>Official web tests: Rustle rc.45 47%, Rustle rc.39 25%, Chrome 95%, Edge 94%, Firefox 91%, Safari 86%; Speedometer 3.1: Rustle rc.45 4.8, Chrome 27.2, Edge not measured yet, Firefox not measured yet; JetStream 3: Rustle rc.45 189, Chrome 257, Edge not measured yet, Firefox not measured yet; Memory with 24 tabs: Rustle rc.45 8.2 GB, Chrome 4.0 GB, Edge not measured yet, Firefox not measured yet</title>
+<text x="0" y="20" font-size="16" font-weight="600" fill="#1f2328">Official web tests</text>
+<text x="0" y="39" font-size="12.5" fill="#59636e">Test files passed completely, higher is better</text>
+<text x="0" y="69" font-size="13.5" font-weight="600" fill="#1f2328">Rustle rc.45</text>
+<path fill="#257de0" d="M92 56h106.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-106.5z"/>
+<text x="210.5" y="69" font-size="13.5" font-weight="600" fill="#1f2328">47%</text>
+<text x="0" y="97" font-size="13.5" fill="#1f2328">Rustle rc.39</text>
+<path fill="#a9cbf3" d="M92 84h55.4a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-55.4z"/>
+<text x="159.4" y="97" font-size="13.5" fill="#1f2328">25%</text>
+<text x="0" y="125" font-size="13.5" fill="#1f2328">Chrome</text>
+<path fill="#9aa4ae" d="M92 112h219.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-219.5z"/>
+<text x="323.5" y="125" font-size="13.5" fill="#1f2328">95%</text>
+<text x="0" y="153" font-size="13.5" fill="#1f2328">Edge</text>
+<path fill="#9aa4ae" d="M92 140h219.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-219.0z"/>
+<text x="323.0" y="153" font-size="13.5" fill="#1f2328">94%</text>
+<text x="0" y="181" font-size="13.5" fill="#1f2328">Firefox</text>
+<path fill="#9aa4ae" d="M92 168h211.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-211.9z"/>
+<text x="315.9" y="181" font-size="13.5" fill="#1f2328">91%</text>
+<text x="0" y="209" font-size="13.5" fill="#1f2328">Safari</text>
+<path fill="#9aa4ae" d="M92 196h199.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-199.0z"/>
+<text x="303.0" y="209" font-size="13.5" fill="#1f2328">86%</text>
+<path stroke="#d1d9e0" d="M91.5 52V216"/>
+<text x="440" y="20" font-size="16" font-weight="600" fill="#1f2328">Speedometer 3.1</text>
+<text x="440" y="39" font-size="12.5" fill="#59636e">Web app speed, higher is better</text>
+<text x="440" y="69" font-size="13.5" font-weight="600" fill="#1f2328">Rustle rc.45</text>
+<path fill="#257de0" d="M532 56h37.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-37.2z"/>
+<text x="581.2" y="69" font-size="13.5" font-weight="600" fill="#1f2328">4.8</text>
+<text x="440" y="97" font-size="13.5" fill="#1f2328">Chrome</text>
+<path fill="#9aa4ae" d="M532 84h232.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-232.0z"/>
+<text x="776.0" y="97" font-size="13.5" fill="#1f2328">27.2</text>
+<text x="440" y="125" font-size="13.5" fill="#1f2328">Edge</text>
+<text x="540.0" y="125" font-size="13.5" fill="#59636e">not measured yet</text>
+<text x="440" y="153" font-size="13.5" fill="#1f2328">Firefox</text>
+<text x="540.0" y="153" font-size="13.5" fill="#59636e">not measured yet</text>
+<path stroke="#d1d9e0" d="M531.5 52V160"/>
+<text x="0" y="264" font-size="16" font-weight="600" fill="#1f2328">JetStream 3</text>
+<text x="0" y="283" font-size="12.5" fill="#59636e">JavaScript speed, higher is better</text>
+<text x="0" y="313" font-size="13.5" font-weight="600" fill="#1f2328">Rustle rc.45</text>
+<path fill="#257de0" d="M92 300h170.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-170.0z"/>
+<text x="274.0" y="313" font-size="13.5" font-weight="600" fill="#1f2328">189</text>
+<text x="0" y="341" font-size="13.5" fill="#1f2328">Chrome</text>
+<path fill="#9aa4ae" d="M92 328h232.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-232.0z"/>
+<text x="336.0" y="341" font-size="13.5" fill="#1f2328">257</text>
+<text x="0" y="369" font-size="13.5" fill="#1f2328">Edge</text>
+<text x="100.0" y="369" font-size="13.5" fill="#59636e">not measured yet</text>
+<text x="0" y="397" font-size="13.5" fill="#1f2328">Firefox</text>
+<text x="100.0" y="397" font-size="13.5" fill="#59636e">not measured yet</text>
+<path stroke="#d1d9e0" d="M91.5 296V404"/>
+<text x="440" y="264" font-size="16" font-weight="600" fill="#1f2328">Memory with 24 tabs</text>
+<text x="440" y="283" font-size="12.5" fill="#59636e">Real websites, lower is better</text>
+<text x="440" y="313" font-size="13.5" font-weight="600" fill="#1f2328">Rustle rc.45</text>
+<path fill="#257de0" d="M532 300h232.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-232.0z"/>
+<text x="776.0" y="313" font-size="13.5" font-weight="600" fill="#1f2328">8.2 GB</text>
+<text x="440" y="341" font-size="13.5" fill="#1f2328">Chrome</text>
+<path fill="#9aa4ae" d="M532 328h111.1a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-111.1z"/>
+<text x="655.1" y="341" font-size="13.5" fill="#1f2328">4.0 GB</text>
+<text x="440" y="369" font-size="13.5" fill="#1f2328">Edge</text>
+<text x="540.0" y="369" font-size="13.5" fill="#59636e">not measured yet</text>
+<text x="440" y="397" font-size="13.5" fill="#1f2328">Firefox</text>
+<text x="540.0" y="397" font-size="13.5" fill="#59636e">not measured yet</text>
+<path stroke="#d1d9e0" d="M531.5 296V404"/>
+</svg>
