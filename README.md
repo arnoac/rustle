@@ -36,25 +36,23 @@ Web pages run in separate processes that can't open your files or start programs
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/scores-dark.svg">
-  <img src="images/scores-light.svg" alt="Rustle rc.45 and rc.39 compared with Chrome, Edge, Firefox and Safari. The numbers are in the table below.">
+  <img src="images/scores-light.svg" alt="Rustle rc.51, rc.45 and rc.39 compared with Chrome, Edge, Firefox and Safari. The numbers are in the table below.">
 </picture>
 
 The web test results of the other browsers are public ones from [wpt.fyi](https://wpt.fyi/). Everything else was measured on one Windows 11 PC. Chrome's web tests ran there too and came out 2 points lower than on wpt.fyi, so small differences mean little.
 
-| | Rustle rc.45 | Rustle rc.39 | Chrome | Edge | Firefox | Safari |
-|---|---|---|---|---|---|---|
-| Official web tests | 47% | 25% | 95% | 94% | 91% | 86% |
-| Speedometer 3.1 | 4.8 |  | 27.2 | not measured yet | not measured yet |  |
-| JetStream 3 | 189 |  | 257 | not measured yet | not measured yet |  |
-| Memory with 24 tabs | 8.2 GB |  | 4.0 GB | not measured yet | not measured yet |  |
+| | Rustle rc.51 | Rustle rc.45 | Rustle rc.39 | Chrome | Edge | Firefox | Safari |
+|---|---|---|---|---|---|---|---|
+| Official web tests | 64% | 47% | 25% | 95% | 94% | 91% | 86% |
+| Speedometer 3.1 | not measured yet | 4.8 |  | 27.2 | not measured yet | not measured yet |  |
+| JetStream 3 | not measured yet | 189 |  | 257 | not measured yet | not measured yet |  |
+| Memory with 24 tabs | not measured yet | 8.2 GB |  | 4.0 GB | not measured yet | not measured yet |  |
 
-rc.39 was the first public version, six days before rc.46. It passed 25% of the web tests and rc.45 passes 47%. Its speed and memory have not been measured.
+In the web tests, rc.51 passes 64%, up from 47% in rc.45 and 25% in rc.39, the first public version. Much of the work since rc.45 went into what failed in these tests, so other sites and tests may not have gained as much.
 
-Rustle is behind the other browsers in all four. The chart is redrawn with every release, so you can see whether the gap is closing.
+Speed and memory were last measured in rc.45. rc.51 hasn't been measured yet, and the table says so. Rustle was behind the other browsers in all of them. The chart is redrawn with every release, so you can see whether the gap is closing.
 
-The numbers are from December 2026 and rc.45. rc.46 is a small security release on top of it and hasn't been measured again.
-
-- The [web tests](https://web-platform-tests.org/) are the suite that browser makers share. The chart counts 3,743 files from it, a selection and not the whole suite. The public results are for Chrome 159, Edge 159, Firefox 162 and Safari 27.3. Some files ran in real tabs in rc.45, which rc.39 can't do in this test. That accounts for less than one point.
+- The [web tests](https://web-platform-tests.org/) are the suite that browser makers share. The chart counts 3,743 files from it, a selection and not the whole suite. The public results are for Chrome 159, Edge 159, Firefox 162 and Safari 27.3. For rc.45, some files ran in real tabs, for the other two versions none did. That accounts for less than one point.
 - Speedometer, JetStream and memory were measured with Chrome 159. Safari is missing there because it doesn't run on Windows.
 
 ## Milestones
@@ -64,13 +62,14 @@ Reached:
 - rc.39, 21 December 2026: the first public version.
 - rc.45: 47% of the web tests above, up from 25% in rc.39.
 - rc.45: web pages run in separate processes that can't open your files or start programs.
+- rc.51: 64% of the web tests above. The goal was 60%.
 - rc.45: 24 tabs of real websites fit in 8.2 GB of memory. A build from a few days earlier needed 14 GB.
 
 Next:
 
-- Pass 60% of the web tests above. It is 47% now.
-- Score 10 in Speedometer. It is 4.8 now.
-- Need no more memory than Chrome for the same 24 tabs, which is about half of what Rustle needs now.
+- Pass 75% of the web tests above. It is 64% now.
+- Score 10 in Speedometer. It was 4.8 in rc.45.
+- Need no more memory than Chrome for the same 24 tabs, which is about half of what rc.45 needed.
 - Run embedded pages from other sites in a process of their own.
 
 Later:
@@ -88,6 +87,8 @@ These are goals and not promises, and they have no dates.
 - Twitch streams start slowly and can stutter at first.
 - Video calls and screen sharing don't work yet.
 - Netflix and other services with copy-protected video don't play.
+- Signing in to a Google account can be refused, because Google doesn't accept every browser.
+- On networks that inspect encrypted traffic, such as some company networks, https pages may not open. Rustle doesn't use Windows' proxy settings yet.
 - There are no browser extensions.
 - Busy pages keep the processor working harder than in Chrome, even when you only leave them open.
 - An embedded page from another site still shares a process with the page around it.
